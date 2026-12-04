@@ -1,3 +1,8 @@
+## 0.6.1 - 2026-12-04
+
+- Update the TOC interface version to 120107 for Midnight patch 12.1.7.
+- Compatibility metadata update only; no gameplay code changes.
+
 ## 0.6.0
 - Release the redesigned Ideas / Interests / Preferences workflow with first-character onboarding and a movable, persistent goal tracker.
 - Expand the raid catalog to 51 instances from Classic through Dragonflight, including Molten Core, Blackwing Lair, Ahn'Qiraj and all Dragonflight raids. Use native raid artwork and retain level/lockout filtering.

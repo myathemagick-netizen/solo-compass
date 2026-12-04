@@ -1,8 +1,8 @@
-## Interface: 120105
+## Interface: 120107
 ## Title: Solo Compass
 ## Notes: Choose your next adventure: a few useful ideas based on your interests and session time.
 ## Author: myathemagick-netizen
-## Version: 0.6.0
+## Version: 0.6.1
 ## IconTexture: Interface\Icons\INV_Misc_Map_01
 ## X-Curse-Project-ID: 1556060
 ## SavedVariables: SoloCompassDB
